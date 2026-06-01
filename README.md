@@ -61,6 +61,7 @@ Aquí tienes un vistazo a mis proyectos más relevantes, los cuales reflejan mi 
 
 | Proyecto | Descripción / Rol | Tecnologías Clave | Enlaces |
 | :--- | :--- | :--- | :--- |
+| **KBeca** | Plataforma de búsqueda y emparejamiento de becas en México. Motor de matching con índices GIN en PostgreSQL, pipeline de ingesta con IA (Gemini + Playwright), arquitectura RSC y privacidad total sin cookies. Lighthouse 100 en rendimiento y accesibilidad. | Next.js 15, TypeScript, Drizzle ORM, PostgreSQL, TailwindCSS v4, Python, Gemini API | [💻 Código](https://github.com/DavidSiSx/KBeca) |
 | **Hexacore** | Asesor táctico de Pokémon competitivo impulsado por Inteligencia Artificial. Incluye inyección de datos metagame RAG, motor de daño y validación VGC. | React 19, PostgreSQL, pgvector, Gemini API, Transformers.js | [💻 Código](https://github.com/DavidSiSx/hexacore) |
 | **Invitaciones XV** | Sistema modular de confirmación de asistencia y asignación de mesas dinámicas con backend corporativo y 3 clientes independientes. | NestJS, TypeORM, MySQL, React, DTOs | [💻 Código](https://github.com/DavidSiSx/Sistema-InvitacionesXV) |
 | **Gestor Agrícola** | Plataforma IoT de monitoreo y trazado geoespacial de parcelas agrícolas con métricas de sensores de telemetría y georutas. | React, Mapbox GL, Chart.js, Firebase, Express, JWT, MySQL | [💻 Front](https://github.com/DavidSiSx/Front-Gestor-agricola-Terminado) <br> [💻 Back](https://github.com/DavidSiSx/Back-Gestor-agricola) |
