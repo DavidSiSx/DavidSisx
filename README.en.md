@@ -2,33 +2,40 @@
 
 # David Sierra Sosa
 
-I'm a tenth-term Software Development and Management Engineering student at Universidad Tecnológica de Cancún. I build interfaces with React, Next.js, and TypeScript and integrate REST APIs and databases in my projects.
+I'm a final-term (10th term) Software Development and Management Engineering student at Universidad Tecnológica de Cancún. I build multiplatform software and full-stack web applications using React, Next.js, and TypeScript, backend APIs (.NET, Node.js, PHP), Unity/C#, and applied AI workflows (RAG, vector databases, and automated pipelines).
 
-**Available for a 480-hour professional internship from January through April 2027.** I'm looking to join a web development team in a remote or hybrid role based in Cancún, Mexico.
+**Available for a 480-hour professional internship (estadía) from January through April 2027.** I'm looking to join a web, full-stack, or multiplatform development team in a remote, hybrid, or on-site role in Cancún, Mexico.
 
 ## Experience
 
 **Frontend Development Intern, Genotipo** · May–August 2025
 
-I fixed UI issues and adapted views for different devices with CodeIgniter and Tailwind CSS. I built the initial views for Arte Gasolineras within an MVC architecture and worked with the team using Gitflow and Bitbucket.
+Optimized existing web interfaces by resolving UI/UX issues and adapting responsive views across devices with PHP (CodeIgniter) and Tailwind CSS. Built the base views for *Arte Gasolineras* within a scalable MVC architecture and collaborated with the engineering team using Gitflow and Bitbucket.
 
 ## Selected Projects
 
 | Project | What it does |
 | --- | --- |
-| [KBeca](https://github.com/DavidSiSx/KBeca) | Scholarship search platform for Mexico. It matches scholarships to student profiles using PostgreSQL and GIN indexes and ingests listings with Python, Playwright, and Gemini. The frontend uses Next.js and TypeScript. |
-| [User and Role Management REST API](https://github.com/DavidSiSx/WebApplication2) | API built with C#, ASP.NET Core, Entity Framework Core, Dapper, and SQL Server and documented with Swagger/OpenAPI. |
-| [Invitaciones XV](https://github.com/DavidSiSx/Sistema-InvitacionesXV) | RSVP and table assignment system with React clients and a NestJS API backed by MySQL. |
-| [Hexacore](https://github.com/DavidSiSx/hexacore) | Competitive Pokémon recommendations using pgvector for context retrieval and Gemini for output validation. |
+| [KBeca](https://github.com/DavidSiSx/KBeca) ([Live Demo](https://kbeca.vercel.app/es)) | Scholarship search and matching platform for Mexico deployed on Vercel (100/100 Lighthouse). Powered by PostgreSQL GIN indexes, automated data ingestion with Python, Playwright, Gemini, and GitHub Actions, and a Next.js 16 + Drizzle ORM + TypeScript frontend. |
+| [Hexacore](https://github.com/DavidSiSx/hexacore) | AI recommendation and analytics platform built with a hybrid RAG pipeline (local `Transformers.js` embeddings + `pgvector` on Supabase), structured Gemini outputs via SSE streaming, and Vitest tests. |
+| [StudyAI Frontend](https://github.com/DavidSiSx/StudyAI-Frontend) | AI study platform structured with Feature-Sliced Design (FSD), Next.js 16, TanStack Query, Zustand, Supabase, LCP optimization, and a GitHub Actions CI pipeline (`tsc`, ESLint, Prettier, Vitest, build). |
+| [EchoScrap](https://github.com/ShiroRex/EchoScrap) | Collaborative 3D game project in Unity and C# built under Gitflow and Pull Request reviews (325+ commits across combat mechanics, upgrades, persistent UI settings, and zero-GC VFX). |
+| [Gestor Agrícola](https://github.com/DavidSiSx/Front-Gestor-agricola-Terminado) ([API](https://github.com/DavidSiSx/Back-Gestor-agricola)) | IoT and geospatial monitoring dashboard using React, Mapbox GL, Chart.js, and Firebase, backed by a Node.js/Express REST API with JWT authentication and MySQL. |
 
-Other projects include [an agricultural monitoring dashboard](https://github.com/DavidSiSx/Front-Gestor-agricola-Terminado), [a barbershop appointment system](https://github.com/DavidSiSx/Zotz-Gestion-Para-Barberia), and [a student data dashboard](https://github.com/DavidSiSx/DashboardImpactodeIAenAlumnos).
+Additional academic work includes a [User and Role Management REST API in ASP.NET Core (.NET 10) with EF Core, Dapper, and SQL Server](https://github.com/DavidSiSx/WebApplication2) and a [modular event RSVP system with NestJS and TypeORM](https://github.com/DavidSiSx/Sistema-InvitacionesXV).
 
-## Education
+## Tech Stack
 
-- Engineering Degree in Software Development and Management, Universidad Tecnológica de Cancún · 2025–2027 (expected)
-- Higher University Technician (TSU) in IT, Software Development, Universidad Tecnológica de Cancún · 2023–2025
-- Cisco Networking Academy · JavaScript Essentials 1 and 2, CCNA Switching, Routing, and Wireless Essentials
-- English B1 (TOEFL iBT)
+- **Frontend:** React 19, Next.js 16, TypeScript, Tailwind CSS v4, Zustand, TanStack Query, React Native, Mapbox GL, Recharts
+- **Backend & DB:** Node.js, NestJS 11, Express, PHP (CodeIgniter), C# / ASP.NET Core (.NET 10), PostgreSQL (`pgvector`), MySQL, SQL Server, Drizzle ORM, Prisma, EF Core / Dapper
+- **AI, Testing & Tooling:** Gemini API, RAG / Embeddings, Python + Playwright, Vitest, GitHub Actions (CI/CD), Unity, Git / Gitflow, Bitbucket, Supabase, Vercel, Firebase
+
+## Education & Certifications
+
+- B.S. in Software Development and Management, Universidad Tecnológica de Cancún · 2025 – Apr. 2027 (Expected)
+- Associate Degree (TSU) in IT, Software Development, Universidad Tecnológica de Cancún · 2023 – 2025
+- Cisco Networking Academy · CCNA: Switching, Routing, and Wireless Essentials · JavaScript Essentials 1 & 2
+- English B1 (TOEFL iBT Certified)
 
 ## Contact
 
