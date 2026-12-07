@@ -97,7 +97,7 @@ Aquí tienes una selección de mis proyectos más relevantes, que reflejan mi ex
 ### 📊 Mis Estadísticas en GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api?username=DavidSiSx&show_icons=true&theme=tokyonight&locale=es&hide_border=true" alt="Estadísticas de DavidSiSx" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DavidSiSx&theme=tokyonight" alt="Estadísticas de DavidSiSx" />
   <br/><br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=DavidSiSx&theme=tokyonight&hide_border=true" alt="Racha de Commits de DavidSiSx" />
 </div>

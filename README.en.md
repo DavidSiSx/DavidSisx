@@ -97,7 +97,7 @@ Here is a look at my most relevant projects, reflecting my experience building p
 ### 📊 My GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api?username=DavidSiSx&show_icons=true&theme=tokyonight&locale=en&hide_border=true" alt="DavidSiSx's Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DavidSiSx&theme=tokyonight" alt="DavidSiSx's Stats" />
   <br/><br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=DavidSiSx&theme=tokyonight&hide_border=true" alt="DavidSiSx's Commit Streak" />
 </div>
