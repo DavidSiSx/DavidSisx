@@ -1,97 +1,35 @@
-<div align="right">
-  <a href="https://github.com/DavidSiSx/DavidSisx/blob/main/README.md">
-    <img src="https://img.shields.io/badge/Traducir-Espa%C3%B1ol-green?style=for-the-badge&logo=google-translate&logoColor=white" alt="Translate to Spanish" />
-  </a>
-</div>
+[Leer en español](README.md)
 
-# Hi! I'm David Sierra 👋
+# David Sierra Sosa
 
-<div align="center">
-  <h3>💻 Multiplatform Software Developer | Frontend Focus</h3>
-  <p>Student at the Technological University of Cancún. Passionate about building solid and efficient digital experiences, combining software engineering, clean architecture, and intentional design.</p>
-</div>
+I'm a tenth-term Software Development and Management Engineering student at Universidad Tecnológica de Cancún. I build interfaces with React, Next.js, and TypeScript and integrate REST APIs and databases in my projects.
 
----
+**Available for a 480-hour professional internship from January through April 2027.** I'm looking to join a web development team in a remote or hybrid role based in Cancún, Mexico.
 
-### 🛠️ My Tech Stack
+## Experience
 
-<div align="center">
-  
-  #### Frontend
-  [![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
-  [![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
-  [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-  [![TailwindCSS](https://img.shields.io/badge/Tailwind_v4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-  
-  #### Backend & DB
-  [![NestJS](https://img.shields.io/badge/NestJS_11-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)](https://nestjs.com/)
-  [![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-  [![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
-  [![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
-  [![TypeORM](https://img.shields.io/badge/TypeORM-E53935?style=for-the-badge&logo=typeorm&logoColor=white)](https://typeorm.io/)
-  [![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)](https://www.prisma.io/)
-  [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-  [![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+**Frontend Development Intern, Genotipo** · May–August 2025
 
-  #### APIs, Tooling & Integrations
-  [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-  [![Mapbox](https://img.shields.io/badge/Mapbox_GL-4264FB?style=for-the-badge&logo=mapbox&logoColor=white)](https://www.mapbox.com/)
-  [![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://www.chartjs.org/)
-  [![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
-  [![Gemini API](https://img.shields.io/badge/Gemini_API-8E75C2?style=for-the-badge&logo=google-gemini&logoColor=white)](https://ai.google.dev/)
-  
-</div>
+I fixed UI issues and adapted views for different devices with CodeIgniter and Tailwind CSS. I built the initial views for Arte Gasolineras within an MVC architecture and worked with the team using Gitflow and Bitbucket.
 
----
+## Selected Projects
 
-### 💼 Recent Professional Experience
+| Project | What it does |
+| --- | --- |
+| [KBeca](https://github.com/DavidSiSx/KBeca) | Scholarship search platform for Mexico. It matches scholarships to student profiles using PostgreSQL and GIN indexes and ingests listings with Python, Playwright, and Gemini. The frontend uses Next.js and TypeScript. |
+| [User and Role Management REST API](https://github.com/DavidSiSx/WebApplication2) | API built with C#, ASP.NET Core, Entity Framework Core, Dapper, and SQL Server and documented with Swagger/OpenAPI. |
+| [Invitaciones XV](https://github.com/DavidSiSx/Sistema-InvitacionesXV) | RSVP and table assignment system with React clients and a NestJS API backed by MySQL. |
+| [Hexacore](https://github.com/DavidSiSx/hexacore) | Competitive Pokémon recommendations using pgvector for context retrieval and Gemini for output validation. |
 
-#### **Genotipo** | Cancún, Quintana Roo
-**Frontend Developer Intern** | *May 2025 – August 2025*
+Other projects include [an agricultural monitoring dashboard](https://github.com/DavidSiSx/Front-Gestor-agricola-Terminado), [a barbershop appointment system](https://github.com/DavidSiSx/Zotz-Gestion-Para-Barberia), and [a student data dashboard](https://github.com/DavidSiSx/DashboardImpactodeIAenAlumnos).
 
-*   **UI/UX Optimization & Maintenance**: Optimized and maintained user interfaces on existing web applications, resolving UI/UX issues and ensuring cross-device responsiveness using **Tailwind CSS** and **CodeIgniter (PHP)**.
-*   **Initial Frontend Architecture**: Structured the initial frontend architecture and developed core components for the "Arte Gasolineras" project, delivering scalable, modular, and type-safe code under professional standards.
-*   **Collaboration & AI Assist**: Collaborated in aligning technical requirements and validating deliverables with technical leadership, integrating AI-assisted tools to accelerate component development times.
+## Education
 
----
+- Engineering Degree in Software Development and Management, Universidad Tecnológica de Cancún · 2025–2027 (expected)
+- Higher University Technician (TSU) in IT, Software Development, Universidad Tecnológica de Cancún · 2023–2025
+- Cisco Networking Academy · JavaScript Essentials 1 and 2, CCNA Switching, Routing, and Wireless Essentials
+- English B1 (TOEFL iBT)
 
-### 🚀 Selected Projects
+## Contact
 
-Here is a look at my most relevant projects, reflecting my capability to design robust databases, structure efficient APIs, and create fluid interfaces:
-
-| Project | Description / Role | Key Technologies | Links |
-| :--- | :--- | :--- | :--- |
-| **Hexacore** | AI-powered competitive Pokémon tactics advisor. Features RAG metagame context injection, damage calculation engine, and VGC validator. | React 19, PostgreSQL, pgvector, Gemini API, Transformers.js | [💻 Code](https://github.com/DavidSiSx/hexacore) |
-| **Invitaciones XV** | Modular guest RSVP and table management platform featuring a NestJS API and 3 independent React frontend apps. | NestJS, TypeORM, MySQL, React, DTOs | [💻 Code](https://github.com/DavidSiSx/Sistema-InvitacionesXV) |
-| **Gestor Agrícola** | Agricultural IoT platform featuring Mapbox GL coordinates routing, telemetry data charts, and real-time database sync. | React, Mapbox GL, Chart.js, Firebase, Express, JWT, MySQL | [💻 Front](https://github.com/DavidSiSx/Front-Gestor-agricola-Terminado) <br> [💻 Back](https://github.com/DavidSiSx/Back-Gestor-agricola) |
-| **Zotz Barber** | Barbershop appointment scheduler and dynamic branch locator integrated with the Google Maps JavaScript SDK. | React, React Router v6, Google Maps API, CSS | [💻 Code](https://github.com/DavidSiSx/Zotz-Gestion-Para-Barberia) |
-| **AI Dashboard** | Educational data analytics single-page application built to parse local CSV datasets and output responsive charts. | Next.js 16, PapaParse, Recharts, Tailwind v4 | [💻 Code](https://github.com/DavidSiSx/DashboardImpactodeIAenAlumnos) |
-
----
-
-### 🎓 Education & Certifications
-
-*   **TSU in Multiplatform Software Development** | Technological University of Cancún *(2024 - Present)*
-*   **CCNA: Switching, Routing, and Wireless Essentials** | Cisco Networking Academy
-*   **Cisco JavaScript Essentials 1 & 2** | Cisco Networking Academy
-*   **English Proficiency**: TOEFL IBT Certification - B1 Level
-
----
-
-### 📊 My GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api?username=DavidSiSx&show_icons=true&theme=tokyonight&locale=en&hide_border=true" alt="DavidSiSx's Stats" />
-  <br/><br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DavidSiSx&theme=tokyonight&hide_border=true" alt="DavidSiSx's Commit Streak" />
-</div>
-
----
-
-### 📫 Connect with Me
-
-I am open to professional residency opportunities, full-stack software development roles, or collaborations in open-source projects.
-
-*   💼 **LinkedIn:** [David Sierra Sosa](https://www.linkedin.com/in/david-sierra-sosa-522297356/)
-*   📧 **Email:** [davidsierrasosa01@gmail.com](mailto:davidsierrasosa01@gmail.com)
-*   🌐 **Portfolio Website:** [davidsisx.github.io/Portfolio](https://davidsisx.github.io/Portfolio/)
+[Portfolio](https://davidsisx.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/david-sierra-sosa-522297356/) · [Email](mailto:davidsierrasosa01@gmail.com)
